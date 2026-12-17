@@ -12,6 +12,6 @@ https://s.id/almerputraangkasa
 
 https://www.instagram.com/sinyalpulang
 
-https://m.youtube.com/@SinyalPulang
+https://youtube.com/@SinyalPulang
 
 https://www.tiktok.com/@sinyalpulang
